@@ -2,13 +2,13 @@ Der TextReplacer fungiert als Tool zum schnellen generieren von Template / Vorla
 
 Sein Menü gliedert sich in 4 Abschnitte
 
-*     Den eigentlichen “TextReplacer”
+*Den eigentlichen “TextReplacer”
 
-*     “TemplateCreator”
+*“TemplateCreator”
 
-*     “RegExr”
+*“RegExr”
 
-*     “WorkFlow”
+*“WorkFlow”
 
 # TextReplacer
 
